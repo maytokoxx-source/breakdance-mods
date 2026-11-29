@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "breakdancemobs",
+  "version": "${version}",
+  "name": "Breakdance Mobs",
+  "description": "Mobs you look at start breakdancing.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.breakdancemobs.BreakdanceMobs"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
